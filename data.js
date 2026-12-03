@@ -21,7 +21,7 @@ window.PORTFOLIO_DATA = {
     // Placeholder: ganti "#" dengan URL profil LinkedIn Anda yang sebenarnya
     linkedin: "https://www.linkedin.com/in/wildanyasykur",
     // Placeholder: ganti dengan alamat email aktif Anda
-    email: "mailto:dannwil330@gmail.com",
+    email: "mailto: dannwil330@gmail.com",
   },
 
   // --------------------------------------------------------------------------
