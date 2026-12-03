@@ -19,9 +19,9 @@ window.PORTFOLIO_DATA = {
   socials: {
     github: "https://github.com/WildanYasykur",
     // Placeholder: ganti "#" dengan URL profil LinkedIn Anda yang sebenarnya
-    linkedin: "#",
+    linkedin: "https://www.linkedin.com/in/wildanyasykur",
     // Placeholder: ganti dengan alamat email aktif Anda
-    email: "mailto:wildan@email.com",
+    email: "mailto:dannwil330@gmail.com",
   },
 
   // --------------------------------------------------------------------------
